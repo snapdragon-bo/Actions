@@ -1,0 +1,8 @@
+name: Hola mundo
+on: [push]
+jobs:
+    hola:
+        runs-on: windows-latest
+        steps:
+            - name: Hola mundo
+              run: echo "Hola mundo"
